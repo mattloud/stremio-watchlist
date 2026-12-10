@@ -1,6 +1,407 @@
 {
   "metas": [
     {
+      "id": "tt36415529",
+      "type": "movie",
+      "name": "Behemoth!",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt36415529.webp",
+      "releaseInfo": "2026",
+      "description": "Follows a musician from a family of musicians who returns to Los Angeles. A love letter to the music of the movies and the people who make it.",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "",
+      "director": [
+        "Tony Gilroy"
+      ]
+    },
+    {
+      "id": "tt34382912",
+      "type": "movie",
+      "name": "The Gallerist",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt34382912.webp",
+      "releaseInfo": "2026",
+      "description": "A gallerist, driven by desperation, hatches a scheme to sell a dead guy at Art Basel Miami.",
+      "genres": [
+        "Thriller"
+      ],
+      "imdbRating": ""
+    },
+    {
+      "id": "tt18270542",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt18270542.webp",
+      "releaseInfo": "2026",
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.5",
+      "director": [
+        "Brad Bird"
+      ]
+    },
+    {
+      "id": "tt37363222",
+      "type": "movie",
+      "name": "Elsinore",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt37363222.webp",
+      "releaseInfo": "2026",
+      "description": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration fo",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "director": [
+        "Simon Stone"
+      ]
+    },
+    {
+      "id": "tt38980819",
+      "type": "movie",
+      "name": "The Friend's House is Here",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt38980819.webp",
+      "releaseInfo": "2026",
+      "description": "In Tehran\u2019s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life\u2014until their secret circle is discovered. Shot covertly but far removed from fa",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.0",
+      "director": [
+        "Hossein Keshavarz",
+        "Maryam Ataei"
+      ]
+    },
+    {
+      "id": "tt34718200",
+      "type": "movie",
+      "name": "The Debut",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt34718200.webp",
+      "releaseInfo": "2026",
+      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role\u2014even if it means waging war against the show\u2019s domineering director.",
+      "genres": [
+        "Music",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "director": [
+        "Jesse Eisenberg"
+      ]
+    },
+    {
+      "id": "tt35514120",
+      "type": "movie",
+      "name": "Werwulf",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt35514120.webp",
+      "releaseInfo": "2026",
+      "description": "A harrowing tale of devotion, damnation and the devil within.",
+      "genres": [
+        "Horror"
+      ],
+      "director": [
+        "Robert Eggers"
+      ]
+    },
+    {
+      "id": "tt37171180",
+      "type": "movie",
+      "name": "Artificial",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt37171180.webp",
+      "releaseInfo": "2026",
+      "description": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immen",
+      "genres": [
+        "History",
+        "Drama",
+        "Comedy"
+      ],
+      "imdbRating": "7.2",
+      "director": [
+        "Luca Guadagnino"
+      ]
+    },
+    {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "The Holdovers",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt14849194.webp",
+      "releaseInfo": "2023",
+      "description": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "director": [
+        "Alexander Payne"
+      ]
+    },
+    {
+      "id": "tt0287467",
+      "type": "movie",
+      "name": "Talk to Her",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0287467.webp",
+      "releaseInfo": "2003",
+      "description": "Two men share an odd friendship while they care for two women who are both in deep comas.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance"
+      ],
+      "imdbRating": "7.9",
+      "director": [
+        "Pedro Almod\u00f3var"
+      ]
+    },
+    {
+      "id": "tt0072962",
+      "type": "movie",
+      "name": "F for Fake",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0072962.webp",
+      "releaseInfo": "1975",
+      "description": "A documentary about fraud and fakery.",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "7.7",
+      "director": [
+        "Orson Welles",
+        "Gary Graver",
+        "Oja Kodar"
+      ]
+    },
+    {
+      "id": "tt0099329",
+      "type": "movie",
+      "name": "Cry-Baby",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0099329.webp",
+      "releaseInfo": "1990",
+      "description": "In 1950s Baltimore, a bad boy with a heart of gold wins the love of a good girl, whose boyfriend sets out for revenge.",
+      "genres": [
+        "Comedy",
+        "Musical"
+      ],
+      "imdbRating": "6.5",
+      "director": [
+        "John Waters"
+      ]
+    },
+    {
+      "id": "tt5715874",
+      "type": "movie",
+      "name": "The Killing of a Sacred Deer",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt5715874.webp",
+      "releaseInfo": "2017",
+      "description": "A devious teen starts to insinuate himself into the life of a renowned surgeon and his family.",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.0",
+      "director": [
+        "Yorgos Lanthimos"
+      ]
+    },
+    {
+      "id": "tt0082933",
+      "type": "movie",
+      "name": "Possession",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0082933.webp",
+      "releaseInfo": "1983",
+      "description": "A woman starts exhibiting increasingly disturbing behavior after asking her husband for a divorce. Suspicions of infidelity soon give way to something much more sinister.",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "7.2",
+      "director": [
+        "Andrzej Zulawski"
+      ]
+    },
+    {
+      "id": "tt0123948",
+      "type": "movie",
+      "name": "Cure",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0123948.webp",
+      "releaseInfo": "2001",
+      "description": "A frustrated detective deals with the case of several gruesome murders committed by people who have no recollection of what they've done.",
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.5",
+      "director": [
+        "Kiyoshi Kurosawa"
+      ]
+    },
+    {
+      "id": "tt1379182",
+      "type": "movie",
+      "name": "Dogtooth",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt1379182.webp",
+      "releaseInfo": "2009",
+      "description": "A controlling, manipulative father locks his three adult offspring in a state of perpetual childhood by keeping them prisoner within the sprawling family compound.",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.1",
+      "director": [
+        "Yorgos Lanthimos"
+      ]
+    },
+    {
+      "id": "tt0070917",
+      "type": "movie",
+      "name": "The Wicker Man",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0070917.webp",
+      "releaseInfo": "1974",
+      "description": "A puritan police sergeant arrives in a Scottish island village in search of a missing girl, who the pagan locals claim never existed.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "director": [
+        "Robin Hardy"
+      ]
+    },
+    {
+      "id": "tt2278871",
+      "type": "movie",
+      "name": "Blue Is the Warmest Colour",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2278871.webp",
+      "releaseInfo": "2013",
+      "description": "Ad\u00e8le's life is changed when she meets Emma, a young woman with blue hair, who will allow her to discover desire and to assert herself as a woman and as an adult. In front of others, Ad\u00e8le grows, seeks herself, loses herself, and ...",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.6",
+      "director": [
+        "Abdellatif Kechiche"
+      ]
+    },
+    {
+      "id": "tt0120265",
+      "type": "movie",
+      "name": "Taste of Cherry",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0120265.webp",
+      "releaseInfo": "1997",
+      "description": "An Iranian man drives his car in search of someone who will quietly bury him under a cherry tree after he commits suicide.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "director": [
+        "Abbas Kiarostami"
+      ]
+    },
+    {
+      "id": "tt13560574",
+      "type": "movie",
+      "name": "X",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt13560574.webp",
+      "releaseInfo": "2022",
+      "description": "In 1979, a group of young filmmakers set out to make an adult film in a rural Texas farm, but when their reclusive, elderly hosts catch them in the act, the crew find themselves fighting for their lives.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.5",
+      "director": [
+        "Ti West"
+      ]
+    },
+    {
+      "id": "tt1127180",
+      "type": "movie",
+      "name": "Drag Me to Hell",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt1127180.webp",
+      "releaseInfo": "2009",
+      "description": "An ambitious loan officer must find a way to shatter a curse that threatens her soul with damnation.",
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.6",
+      "director": [
+        "Sam Raimi"
+      ]
+    },
+    {
+      "id": "tt7322224",
+      "type": "movie",
+      "name": "Triangle of Sadness",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt7322224.webp",
+      "releaseInfo": "2022",
+      "description": "A fashion model celebrity couple join an eventful cruise for the super-rich.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "director": [
+        "Ruben \u00d6stlund"
+      ]
+    },
+    {
+      "id": "tt0115964",
+      "type": "movie",
+      "name": "Crash",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0115964.webp",
+      "releaseInfo": "1997",
+      "description": "A car crash victim suddenly finds himself turned on by car accidents and becomes involved with an underground sub-culture of like-minded souls.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.4",
+      "director": [
+        "David Cronenberg"
+      ]
+    },
+    {
+      "id": "tt0168629",
+      "type": "movie",
+      "name": "Dancer in the Dark",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0168629.webp",
+      "releaseInfo": "2000",
+      "description": "An Eastern European US immigrant with a love for musicals has to cope with the gradual loss of her vision.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Musical"
+      ],
+      "imdbRating": "7.9",
+      "director": [
+        "Lars von Trier"
+      ]
+    },
+    {
+      "id": "tt0114323",
+      "type": "movie",
+      "name": "Safe",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0114323.webp",
+      "releaseInfo": "1995",
+      "description": "An affluent and unexceptional homemaker in the suburbs develops multiple chemical sensitivity.",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.1",
+      "director": [
+        "Todd Haynes"
+      ]
+    },
+    {
       "id": "tt14905854",
       "type": "movie",
       "name": "Hamnet",
@@ -32,56 +433,6 @@
       "imdbRating": "7.2",
       "director": [
         "Kleber Mendon\u00e7a Filho"
-      ]
-    },
-    {
-      "id": "tt30274401",
-      "type": "movie",
-      "name": "Five Nights at Freddy's 2",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt30274401.webp",
-      "releaseInfo": "2025",
-      "description": "One year after the supernatural nightmare at Freddy Fazbear's Pizza, Abby runs away to reconnect with her animatronic friends, uncovering dark secrets about the true origins of Freddy's and unleashing a horror hidden for decades.",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "5.1",
-      "director": [
-        "Emma Tammi"
-      ]
-    },
-    {
-      "id": "tt14142060",
-      "type": "movie",
-      "name": "Rental Family",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt14142060.webp",
-      "releaseInfo": "2025",
-      "description": "An American actor in Tokyo struggling to find purpose lands an unusual gig: working for a Japanese \"rental family\" agency, playing stand-in roles for strangers. He rediscovers purpose, belonging, and the beauty of human connection.",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "7.5",
-      "director": [
-        "Hikari"
-      ]
-    },
-    {
-      "id": "tt24950660",
-      "type": "movie",
-      "name": "Eternity",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt24950660.webp",
-      "releaseInfo": "2025",
-      "description": "In an afterlife where souls have one week to decide where to spend eternity, Joan is faced with the impossible choice between the man she spent her life with and her first love, who died young and has waited decades for her to arr...",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "6.9",
-      "director": [
-        "David Freyne"
       ]
     },
     {
@@ -183,40 +534,6 @@
       ]
     },
     {
-      "id": "tt13453006",
-      "type": "movie",
-      "name": "Red Rocket",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt13453006.webp",
-      "releaseInfo": "2021",
-      "description": "Washed-up porn star Mikey Saber returns to his small Texas hometown and decides if he wants to be with his ex-wife or the donut shop girl hes in love with.",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.1",
-      "director": [
-        "Sean Baker"
-      ]
-    },
-    {
-      "id": "tt18559464",
-      "type": "movie",
-      "name": "My Old Ass",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt18559464.webp",
-      "releaseInfo": "2024",
-      "description": "A mushroom trip brings free-spirited Elliott face-to-face with her 39-year-old self. But when Elliott's \"old ass\" delivers warnings to her younger self, Elliott realizes she has to rethink everything about her family, life and love.",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "6.9",
-      "director": [
-        "Megan Park"
-      ]
-    },
-    {
       "id": "tt0076162",
       "type": "movie",
       "name": "House",
@@ -261,21 +578,6 @@
       "imdbRating": "7.5",
       "director": [
         "Marine Atlan"
-      ]
-    },
-    {
-      "id": "tt9389916",
-      "type": "movie",
-      "name": "Digger",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt9389916.webp",
-      "releaseInfo": "2020",
-      "description": "A father and a son long lost. Love and hate. Digging deep into mud to find their roots. Revenge and Redemption. A Western, revisited.",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "7.4",
-      "director": [
-        "Georgis Grigorakis"
       ]
     },
     {
@@ -430,187 +732,20 @@
       ]
     },
     {
-      "id": "tt14407336",
+      "id": "tt12300742",
       "type": "movie",
-      "name": "The Beast",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt14407336.webp",
-      "releaseInfo": "2024",
-      "description": "In the near future artificial intelligence is in control of everyone's lives and human emotions are perceived as a threat.",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.4",
-      "director": [
-        "Bertrand Bonello"
-      ]
-    },
-    {
-      "id": "tt0472043",
-      "type": "movie",
-      "name": "Apocalypto",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0472043.webp",
-      "releaseInfo": "2006",
-      "description": "As the Mayan kingdom faces its decline, a young man is taken on a perilous journey to a world ruled by fear and oppression.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "7.9",
-      "director": [
-        "Mel Gibson"
-      ]
-    },
-    {
-      "id": "tt0209144",
-      "type": "movie",
-      "name": "Memento",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0209144.webp",
-      "releaseInfo": "2001",
-      "description": "A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife's murderer.",
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "8.4",
-      "director": [
-        "Christopher Nolan"
-      ]
-    },
-    {
-      "id": "tt0206634",
-      "type": "movie",
-      "name": "Children of Men",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0206634.webp",
-      "releaseInfo": "2007",
-      "description": "In 2027, in a chaotic world in which women have somehow become infertile, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea.",
-      "genres": [
-        "Drama",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.9",
-      "director": [
-        "Alfonso Cuar\u00f3n"
-      ]
-    },
-    {
-      "id": "tt0088680",
-      "type": "movie",
-      "name": "After Hours",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0088680.webp",
-      "releaseInfo": "1985",
-      "description": "Ordinary word processor Paul Hackett experiences the worst night of his life after he agrees to visit Marcy, a Soho resident that he met that evening at a coffee shop.",
+      "name": "Bugonia",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt12300742.webp",
+      "releaseInfo": "2025",
+      "description": "Two conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
       "genres": [
         "Comedy",
         "Crime",
-        "Drama"
+        "Sci-Fi"
       ],
-      "imdbRating": "7.6",
+      "imdbRating": "7.4",
       "director": [
-        "Martin Scorsese"
-      ]
-    },
-    {
-      "id": "tt4954522",
-      "type": "movie",
-      "name": "Raw",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4954522.webp",
-      "releaseInfo": "2017",
-      "description": "A young woman, studying to be a vet, develops a craving for human flesh.",
-      "genres": [
-        "Drama",
-        "Horror"
-      ],
-      "imdbRating": "6.9",
-      "director": [
-        "Julia Ducournau"
-      ]
-    },
-    {
-      "id": "tt15574270",
-      "type": "movie",
-      "name": "I Saw the TV Glow",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt15574270.webp",
-      "releaseInfo": "2024",
-      "description": "In late-90s suburbia, a lonely teenager meets a girl at school who introduces him to a mysterious late-night T.V. show. As time goes on, however, questions begin to arise about why the show sometimes seems more real than their own...",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "5.8",
-      "director": [
-        "Jane Schoenbrun"
-      ]
-    },
-    {
-      "id": "tt14039582",
-      "type": "movie",
-      "name": "Drive My Car",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt14039582.webp",
-      "releaseInfo": "2021",
-      "description": "A renowned stage actor and director learns to cope with a big personal loss when he receives an offer to direct a production of Uncle Vanya in Hiroshima.",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "7.5",
-      "director": [
-        "Ryusuke Hamaguchi"
-      ]
-    },
-    {
-      "id": "tt0071615",
-      "type": "movie",
-      "name": "The Holy Mountain",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0071615.webp",
-      "releaseInfo": "1975",
-      "description": "In a corrupt, greed-fueled world, a powerful alchemist leads a messianic character and seven materialistic figures to the Holy Mountain, where they hope to achieve enlightenment.",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "7.7",
-      "director": [
-        "Alejandro Jodorowsky"
-      ]
-    },
-    {
-      "id": "tt26443597",
-      "type": "movie",
-      "name": "Zootopia 2",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt26443597.webp",
-      "releaseInfo": "2025",
-      "description": "Brave rabbit cop Judy Hopps and her friend, the fox Nick Wilde, team up again to crack a new case, the most perilous and intricate of their careers.",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.3",
-      "director": [
-        "Jared Bush",
-        "Byron Howard"
-      ]
-    },
-    {
-      "id": "tt19847976",
-      "type": "movie",
-      "name": "Wicked: For Good",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt19847976.webp",
-      "releaseInfo": "2025",
-      "description": "Elphaba, the future Wicked Witch of the West and her relationship with Glinda, the Good Witch of the North. The second of a two-part feature film adaptation of the Broadway musical.",
-      "genres": [
-        "Drama",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "6.6",
-      "director": [
-        "Jon M. Chu"
+        "Yorgos Lanthimos"
       ]
     },
     {
@@ -631,135 +766,36 @@
       ]
     },
     {
-      "id": "tt14107334",
+      "id": "tt15574270",
       "type": "movie",
-      "name": "The Running Man",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt14107334.webp",
-      "releaseInfo": "2025",
-      "description": "A man joins a game show in which contestants, allowed to flee anywhere in the world, are pursued by \"hunters\" hired to kill them.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.3",
-      "director": [
-        "Edgar Wright"
-      ]
-    },
-    {
-      "id": "tt12300742",
-      "type": "movie",
-      "name": "Bugonia",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt12300742.webp",
-      "releaseInfo": "2025",
-      "description": "Two conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.4",
-      "director": [
-        "Yorgos Lanthimos"
-      ]
-    },
-    {
-      "id": "tt9362736",
-      "type": "movie",
-      "name": "Die My Love",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt9362736.webp",
-      "releaseInfo": "2025",
-      "description": "A writer and young mother is suffering post-partum depression and slowly spiralling into madness. Moving into an old house with her husband, she grows more and more agitated and erratic as her mind begins to unravel.",
+      "name": "I Saw the TV Glow",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt15574270.webp",
+      "releaseInfo": "2024",
+      "description": "In late-90s suburbia, a lonely teenager meets a girl at school who introduces him to a mysterious late-night T.V. show. As time goes on, however, questions begin to arise about why the show sometimes seems more real than their own...",
       "genres": [
         "Drama",
-        "Thriller"
+        "Horror",
+        "Mystery"
       ],
-      "imdbRating": "6.0",
+      "imdbRating": "5.8",
       "director": [
-        "Lynne Ramsay"
+        "Jane Schoenbrun"
       ]
     },
     {
-      "id": "tt30446847",
+      "id": "tt4954522",
       "type": "movie",
-      "name": "Jay Kelly",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt30446847.webp",
-      "releaseInfo": "2025",
-      "description": "Famous movie actor Jay Kelly embarks on a journey of self-discovery, confronting his past and present with his devoted manager Ron. Poignant and humor-filled, pitched at the intersection of regrets and glories.",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "6.5",
-      "director": [
-        "Noah Baumbach"
-      ]
-    },
-    {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "The Prestige",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0482571.webp",
-      "releaseInfo": "2006",
-      "description": "Two magicians dismantle their lives to outmaneuver each other following a shared tragedy. They chase the ultimate illusion across Victorian London, sacrificing sanity and safety to master a teleportation feat that defies all logic.",
+      "name": "Raw",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4954522.webp",
+      "releaseInfo": "2017",
+      "description": "A young woman, studying to be a vet, develops a craving for human flesh.",
       "genres": [
         "Drama",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "imdbRating": "8.5",
-      "director": [
-        "Christopher Nolan"
-      ]
-    },
-    {
-      "id": "tt0076786",
-      "type": "movie",
-      "name": "Suspiria",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0076786.webp",
-      "releaseInfo": "1977",
-      "description": "An American newcomer to a prestigious German ballet academy comes to realize that the school is a front for something sinister amid a series of grisly murders.",
-      "genres": [
         "Horror"
       ],
-      "imdbRating": "7.3",
+      "imdbRating": "6.9",
       "director": [
-        "Dario Argento"
-      ]
-    },
-    {
-      "id": "tt0120663",
-      "type": "movie",
-      "name": "Eyes Wide Shut",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0120663.webp",
-      "releaseInfo": "1999",
-      "description": "A Manhattan doctor embarks on a bizarre, night-long odyssey after his wife's admission of unfulfilled longing.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "7.5",
-      "director": [
-        "Stanley Kubrick"
-      ]
-    },
-    {
-      "id": "tt8399288",
-      "type": "movie",
-      "name": "Memoria",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt8399288.webp",
-      "releaseInfo": "2021",
-      "description": "A woman from Scotland, while traveling in Colombia, begins to notice strange sounds. Soon she begins to think about their appearance.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.4",
-      "director": [
-        "Apichatpong Weerasethakul"
+        "Julia Ducournau"
       ]
     },
     {
@@ -775,57 +811,6 @@
       "imdbRating": "7.6",
       "director": [
         "Charlotte Wells"
-      ]
-    },
-    {
-      "id": "tt7160372",
-      "type": "movie",
-      "name": "The Zone of Interest",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt7160372.webp",
-      "releaseInfo": "2024",
-      "description": "The commandant of Auschwitz and his wife strive to build a dream life for their family in a house next to the camp.",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "imdbRating": "7.3",
-      "director": [
-        "Jonathan Glazer"
-      ]
-    },
-    {
-      "id": "tt13238346",
-      "type": "movie",
-      "name": "Past Lives",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt13238346.webp",
-      "releaseInfo": "2023",
-      "description": "Nora and Hae Sung, two deeply connected childhood friends, are wrested apart after Nora's family emigrates from South Korea. Twenty years later, they are reunited for one fateful week as they confront notions of love and destiny.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.8",
-      "director": [
-        "Celine Song"
-      ]
-    },
-    {
-      "id": "tt4846232",
-      "type": "movie",
-      "name": "Good Time",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4846232.webp",
-      "releaseInfo": "2017",
-      "description": "After a botched robbery lands his brother in jail, a small-time criminal traverses the depraved underbelly of New York City in search of bail money.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.3",
-      "director": [
-        "Benny Safdie",
-        "Josh Safdie"
       ]
     }
   ]
