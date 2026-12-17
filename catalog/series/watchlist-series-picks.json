@@ -1,180 +1,182 @@
 {
   "metas": [
     {
-      "id": "tt31614143",
+      "id": "tt14379784",
       "type": "series",
-      "name": "The Murder of JonBen\u00e9t Ramsey",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt31614143.webp",
-      "releaseInfo": "2026\u2013",
-      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder \u2014 while a flawed investigation unravels amid conflict and media frenzy.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt36475261",
-      "type": "series",
-      "name": "Pride and Prejudice",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt36475261.webp",
-      "releaseInfo": "2026\u2013",
-      "description": "Elizabeth Bennet and wealthy landowner Fitzwilliam Darcy navigate pride and prejudice as obstacles in their complex relationship before finding love and marriage.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": ""
-    },
-    {
-      "id": "tt9340526",
-      "type": "series",
-      "name": "P-Valley",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt9340526.webp",
-      "releaseInfo": "2020\u20132027",
-      "description": "Follows the lives of strip-club dancers working down in the Dirty Delta.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Bad Monkey",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt15203646.webp",
-      "releaseInfo": "2024\u2013",
-      "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt23664162",
-      "type": "series",
-      "name": "The \u00c5re Murders",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt23664162.webp",
-      "releaseInfo": "2025\u2013",
-      "description": "A Stockholm detective under internal investigation heads to a ski resort to unwind, until a young girl's disappearance compels her back to work.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt11691774.webp",
-      "releaseInfo": "2021\u2013",
-      "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt2356777",
-      "type": "series",
-      "name": "True Detective",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2356777.webp",
-      "releaseInfo": "2014\u2013",
-      "description": "Anthology series in which police investigations unearth the personal and professional secrets of those involved, both within and outside the law.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "8.8"
-    },
-    {
-      "id": "tt3655448",
-      "type": "series",
-      "name": "The Young Pope",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt3655448.webp",
-      "releaseInfo": "2016",
-      "description": "The beginning of the pontificate of Lenny Belardo, alias Pius XIII, the first American Pope in history.",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt2149175",
-      "type": "series",
-      "name": "The Americans",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2149175.webp",
-      "releaseInfo": "2013\u20132018",
-      "description": "At the height of the Cold War, married KGB spies pose as Americans in Washington, D.C.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt7366338",
-      "type": "series",
-      "name": "Chernobyl",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt7366338.webp",
-      "releaseInfo": "2019",
-      "description": "In April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months.",
-      "genres": [
-        "Drama",
-        "History",
-        "Thriller"
-      ],
-      "imdbRating": "9.3"
-    },
-    {
-      "id": "tt5687612",
-      "type": "series",
-      "name": "Fleabag",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt5687612.webp",
-      "releaseInfo": "2016\u20132019",
-      "description": "Series adapted from the award-winning play about a young woman trying to cope with life in London whilst coming to terms with a recent tragedy.",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tt7908628",
-      "type": "series",
-      "name": "What We Do in the Shadows",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt7908628.webp",
-      "releaseInfo": "2019\u20132024",
-      "description": "A look into the nightly lives of four vampires who have lived together on Staten Island for over a century.",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt8134186",
-      "type": "series",
-      "name": "Devs",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt8134186.webp",
-      "releaseInfo": "2020",
-      "description": "A computer engineer investigates the secretive development division in her company, which she believes is behind the disappearance of her boyfriend.",
+      "name": "The Devil's Hour",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt14379784.webp",
+      "releaseInfo": "2022\u2013",
+      "description": "A woman wakes up every night at exactly 3.33AM, in the middle of the so-called devil's hour between 3AM and 4AM.",
       "genres": [
         "Drama",
         "Mystery",
         "Sci-Fi"
       ],
       "imdbRating": "7.6"
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt11041332.webp",
+      "releaseInfo": "2021\u2013",
+      "description": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt11218290",
+      "type": "series",
+      "name": "Sweetpea",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt11218290.webp",
+      "releaseInfo": "2024\u2013",
+      "description": "The girl everyone overlooks might just be able to get away with murder.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt35685457",
+      "type": "series",
+      "name": "Tantara",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt35685457.webp",
+      "releaseInfo": "2026\u2013",
+      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive \u2014 fighting for a stage where grit could turn to glory.",
+      "genres": [
+        "Drama",
+        "War & Politics"
+      ]
+    },
+    {
+      "id": "tt31806037",
+      "type": "series",
+      "name": "Adolescence",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt31806037.webp",
+      "releaseInfo": "2025",
+      "description": "When a 13-year-old is accused of the murder of a classmate, his family, therapist and the detective in charge are all left asking what really happened.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt11204260",
+      "type": "series",
+      "name": "I May Destroy You",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt11204260.webp",
+      "releaseInfo": "2020",
+      "description": "The question of sexual consent in contemporary life and how, in the new landscape of dating and relationships, we make the distinction between liberation and exploitation.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt2649356",
+      "type": "series",
+      "name": "Sharp Objects",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2649356.webp",
+      "releaseInfo": "2018",
+      "description": "After treating her mental illness, crime reporter Camille Preaker returns to her hometown to solve the murder of two young girls. However, she is forced to face and deal with her own demons too.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt6704972",
+      "type": "series",
+      "name": "The Underground Railroad",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt6704972.webp",
+      "releaseInfo": "2021",
+      "description": "A young woman named Cora makes an amazing discovery during her attempt to break free from slavery in the deep south.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "History"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt4820370",
+      "type": "series",
+      "name": "Channel Zero",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4820370.webp",
+      "releaseInfo": "2016\u20132018",
+      "description": "An anthology series based on creepypastas.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt11280740.webp",
+      "releaseInfo": "2022\u2013",
+      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt0098936",
+      "type": "series",
+      "name": "Twin Peaks",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0098936.webp",
+      "releaseInfo": "1990\u20131991",
+      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt4288182",
+      "type": "series",
+      "name": "Atlanta",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4288182.webp",
+      "releaseInfo": "2016\u20132022",
+      "description": "Earn and his cousin Alfred try to make their way in the world through Atlanta's rap scene. Along the way they come face-to-face with social and economic issues touching on race, relationships, poverty, status, and parenthood.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt2243973",
+      "type": "series",
+      "name": "Hannibal",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2243973.webp",
+      "releaseInfo": "2013\u20132015",
+      "description": "Explores the early relationship between renowned psychiatrist Hannibal Lecter and a young FBI criminal profiler who is haunted by his ability to empathize with serial killers.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "8.5"
     },
     {
       "id": "tt22202452",
@@ -270,73 +272,73 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt2708480",
+      "id": "tt31614143",
       "type": "series",
-      "name": "The Terror",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2708480.webp",
-      "releaseInfo": "2018\u20132026",
-      "description": "Supernatural, semihistorical horror anthology series, where each season is inspired by a different infamous or mysterious real-life historical tragedy.",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Horror"
-      ],
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt3581920",
-      "type": "series",
-      "name": "The Last of Us",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt3581920.webp",
-      "releaseInfo": "2023\u2013",
-      "description": "After a global pandemic destroys civilization, a hardened survivor takes charge of a 14-year-old girl who may be humanity's last hope.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt15435876",
-      "type": "series",
-      "name": "The Penguin",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt15435876.webp",
-      "releaseInfo": "2024",
-      "description": "Following the events of The Batman (2022), Oz Cobb, a.k.a. the Penguin, makes a play to seize the reins of the crime world in Gotham.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt5290382",
-      "type": "series",
-      "name": "Mindhunter",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt5290382.webp",
-      "releaseInfo": "2017\u20132019",
-      "description": "In the late 1970s, two FBI agents broaden the realm of criminal science by investigating the psychology behind murder and end up getting too close to real-life monsters.",
+      "name": "The Murder of JonBen\u00e9t Ramsey",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt31614143.webp",
+      "releaseInfo": "2026\u2013",
+      "description": "A wealthy couple's seemingly idyllic life crumbles when disaster strikes on Christmas 1996. The series examines their relationship, parenting, and the carefully constructed image of perfection they maintained before everything cha...",
       "genres": [
         "Crime",
         "Drama",
         "Mystery"
       ],
-      "imdbRating": "8.6"
+      "imdbRating": ""
     },
     {
-      "id": "tt10574558",
+      "id": "tt36475261",
       "type": "series",
-      "name": "Midnight Mass",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt10574558.webp",
-      "releaseInfo": "2021",
-      "description": "An isolated island community experiences miraculous events - and frightening omens - after the arrival of a charismatic, mysterious young priest.",
+      "name": "Pride and Prejudice",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt36475261.webp",
+      "releaseInfo": "2026\u2013",
+      "description": "Elizabeth Bennet and wealthy landowner Fitzwilliam Darcy navigate pride and prejudice as obstacles in their complex relationship before finding love and marriage.",
       "genres": [
         "Drama",
-        "Fantasy",
-        "Horror"
+        "Romance"
       ],
-      "imdbRating": "7.7"
+      "imdbRating": ""
+    },
+    {
+      "id": "tt9340526",
+      "type": "series",
+      "name": "P-Valley",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt9340526.webp",
+      "releaseInfo": "2020\u20132027",
+      "description": "Follows the lives of strip-club dancers working down in the Dirty Delta.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Bad Monkey",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt15203646.webp",
+      "releaseInfo": "2024\u2013",
+      "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt23664162",
+      "type": "series",
+      "name": "The \u00c5re Murders",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt23664162.webp",
+      "releaseInfo": "2025\u2013",
+      "description": "A Stockholm detective under internal investigation heads to a ski resort to unwind, until a young girl's disappearance compels her back to work.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "6.7"
     },
     {
       "id": "tt10383046",
