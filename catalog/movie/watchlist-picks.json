@@ -1,415 +1,430 @@
 {
   "metas": [
     {
-      "id": "tt39328391",
+      "id": "tt30691214",
       "type": "movie",
-      "name": "Coward",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt39328391.webp",
+      "name": "Forbidden Fruits",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt30691214.webp",
       "releaseInfo": "2026",
-      "description": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "description": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends.",
       "genres": [
-        "Drama",
-        "Romance",
-        "War"
-      ],
-      "imdbRating": "7.4",
-      "director": [
-        "Lukas Dhont"
-      ]
-    },
-    {
-      "id": "tt34718200",
-      "type": "movie",
-      "name": "The Debut",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt34718200.webp",
-      "releaseInfo": "2026",
-      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role\u2014even if it means waging war against the show\u2019s domineering director.",
-      "genres": [
-        "Music",
         "Comedy",
-        "Drama"
+        "Horror"
       ],
-      "imdbRating": "7.8",
+      "imdbRating": "5.2",
       "director": [
-        "Jesse Eisenberg"
+        "Meredith Alloway"
       ]
     },
     {
-      "id": "tt35939341",
+      "id": "tt14619456",
       "type": "movie",
-      "name": "Split Rock",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt35939341.webp",
+      "name": "Faces of Death",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt14619456.webp",
       "releaseInfo": "2026",
-      "description": "Geologists Lauren and Ben investigate a strange anomaly discovered deep within the rocky depths of the Canadian Badlands. After unearthing an ancient force hidden in the hills, the couple must face a series of ever-intensifying horrors.",
+      "description": "Margot Romero, a content moderator haunted by a viral tragedy, must track down a sadistic filmmaker who recreates legendary snuff cinema to silence the internet's obsession with her own past trauma.",
       "genres": [
-        "Horror",
-        "Science Fiction",
-        "Thriller"
+        "Horror"
       ],
-      "imdbRating": "6.1",
+      "imdbRating": "5.8",
       "director": [
-        "Ryan Glover"
+        "Daniel Goldhaber"
       ]
     },
     {
-      "id": "tt36119435",
+      "id": "tt29650028",
       "type": "movie",
-      "name": "Red Snow",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt36119435.webp",
-      "releaseInfo": "2026",
-      "description": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti \u2014 a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Chr",
+      "name": "Jump Scare",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt29650028.webp",
+      "releaseInfo": "2025",
+      "description": "The female metal band \u2018JUMP SCARE\u2019 retreat to a remote cabin to write their next album only to be terrorized by the family of cannibals next door.",
       "genres": [
         "Horror",
         "Comedy"
       ],
-      "imdbRating": "5.8",
+      "imdbRating": "6.2",
       "director": [
-        "Ilja Rautsi"
+        "Donnie Hobbie"
       ]
     },
     {
-      "id": "tt32268691",
+      "id": "tt39386269",
       "type": "movie",
-      "name": "Onslaught",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt32268691.webp",
+      "name": "Unholy Night",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt39386269.webp",
       "releaseInfo": "2026",
-      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "description": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holi",
       "genres": [
-        "Action",
         "Horror",
-        "Sci-Fi"
+        "Comedy"
       ],
-      "imdbRating": "5.4",
+      "imdbRating": "5.1",
       "director": [
-        "Adam Wingard"
+        "Michael Gabriele"
       ]
     },
     {
-      "id": "tt25399154",
+      "id": "tt15284556",
       "type": "movie",
-      "name": "Rose",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt25399154.webp",
+      "name": "Marama",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt15284556.webp",
       "releaseInfo": "2026",
-      "description": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers\u2019 suspicions about his identity grow and they force a reckoning.",
+      "description": "A young Maori woman arrives in Victorian Yorkshire seeking her family history, only to become trapped inside a manor where stolen heritage, buried secrets, and supernatural visions close around her.",
       "genres": [
         "Drama",
-        "History",
-        "War"
-      ],
-      "imdbRating": "7.4",
-      "director": [
-        "Markus Schleinzer"
-      ]
-    },
-    {
-      "id": "tt33335610",
-      "type": "movie",
-      "name": "Clarissa",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt33335610.webp",
-      "releaseInfo": "2026",
-      "description": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnes",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "6.9",
-      "director": [
-        "Chuko Esiri",
-        "Arie Esiri"
-      ]
-    },
-    {
-      "id": "tt37304295",
-      "type": "movie",
-      "name": "Fatherland",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt37304295.webp",
-      "releaseInfo": "2026",
-      "description": "In\u00a01949,\u00a0German\u00a0writer Thomas Mann\u00a0and\u00a0his daughter Erika embark on a road trip across a Germany in ruins,\u00a0from\u00a0US-dominated Frankfurt to Soviet-controlled Weimar.",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "imdbRating": "7.3",
-      "director": [
-        "Pawe\u0142 Pawlikowski"
-      ]
-    },
-    {
-      "id": "tt34378250",
-      "type": "movie",
-      "name": "Pendulum",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt34378250.webp",
-      "releaseInfo": "2026",
-      "description": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it\u2019s too late.",
-      "genres": [
         "Horror",
         "Mystery"
       ],
+      "imdbRating": "6.0",
       "director": [
-        "Mark Heyman"
+        "Taratoa Stappard"
       ]
     },
     {
-      "id": "tt0093342",
+      "id": "tt32332915",
       "type": "movie",
-      "name": "Where Is the Friend's House?",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0093342.webp",
-      "releaseInfo": "1987",
-      "description": "Eight-year-old Ahmed has mistakenly taken his friend Mohammad's notebook. He wants to return it, or else his friend will be expelled from school. The boy determinedly sets out to find Mohammad's home in the neighbouring village.",
+      "name": "I Want Your Sex",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt32332915.webp",
+      "releaseInfo": "2026",
+      "description": "Elliot lands a job for Erika Tracy as her sexual muse.",
       "genres": [
-        "Adventure",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "8.1",
-      "director": [
-        "Abbas Kiarostami"
-      ]
-    },
-    {
-      "id": "tt14444726",
-      "type": "movie",
-      "name": "T\u00e1r",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt14444726.webp",
-      "releaseInfo": "2022",
-      "description": "Set in the international world of Western classical music, the film centers on Lydia T\u00e1r, widely considered one of the greatest living composer-conductors and the very first female director of a major German orchestra.",
-      "genres": [
-        "Drama",
-        "Music"
-      ],
-      "imdbRating": "7.4",
-      "director": [
-        "Todd Field"
-      ]
-    },
-    {
-      "id": "tt1832382",
-      "type": "movie",
-      "name": "A Separation",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt1832382.webp",
-      "releaseInfo": "2011",
-      "description": "A married couple have to decide whether to improve their daughter's life by moving abroad or to stay in Iran and look after a deteriorating parent with Alzheimer's disease.",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "8.3",
-      "director": [
-        "Asghar Farhadi"
-      ]
-    },
-    {
-      "id": "tt32086077",
-      "type": "movie",
-      "name": "All We Imagine as Light",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt32086077.webp",
-      "releaseInfo": "2024",
-      "description": "In Mumbai, Nurse Prabha's routine is troubled when she receives an unexpected gift from her estranged husband. Her younger roommate, Anu, tries in vain to find a spot in the city to be intimate with her boyfriend.",
-      "genres": [
-        "Drama",
+        "Comedy",
         "Romance"
       ],
-      "imdbRating": "7.0",
+      "imdbRating": "5.8",
       "director": [
-        "Payal Kapadia"
+        "Gregg Araki"
       ]
     },
     {
-      "id": "tt0275491",
+      "id": "tt39143902",
       "type": "movie",
-      "name": "Bad Education",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0275491.webp",
-      "releaseInfo": "2005",
-      "description": "An examination on the effect of Franco-era religious schooling and sexual abuse on the lives of two longtime friends.",
+      "name": "Leviticus",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt39143902.webp",
+      "releaseInfo": "2026",
+      "description": "Two teenage boys must escape a violent entity that takes the form of the person they desire most - each other.",
       "genres": [
-        "Crime",
+        "Horror",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.4",
+      "director": [
+        "Adrian Chiarella"
+      ]
+    },
+    {
+      "id": "tt35892608",
+      "type": "movie",
+      "name": "Undertone",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt35892608.webp",
+      "releaseInfo": "2026",
+      "description": "Evy Babic, a skeptical paranormal pod-caster caring for her comatose mother, receives disturbing recordings tied to a folkloric threat, and every new file pulls her closer to fears she can no longer explain away.",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "5.9",
+      "director": [
+        "Ian Tuason"
+      ]
+    },
+    {
+      "id": "tt33270103",
+      "type": "movie",
+      "name": "Honey Bunch",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt33270103.webp",
+      "releaseInfo": "2026",
+      "description": "When Diana wakes from a coma with memory loss, she and her husband seek experimental treatments at a remote facility. As the procedures intensify, their marriage is put to the test and Diana begins to question her husband's true m...",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "5.8",
+      "director": [
+        "Dusty Mancinelli",
+        "Madeleine Sims-Fewer"
+      ]
+    },
+    {
+      "id": "tt35672862",
+      "type": "movie",
+      "name": "Hokum",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt35672862.webp",
+      "releaseInfo": "2026",
+      "description": "A horror writer visits an Irish inn to scatter his parents' ashes, unaware the property is said to be haunted by a witch.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.6",
+      "director": [
+        "Damian McCarthy"
+      ]
+    },
+    {
+      "id": "tt11617052",
+      "type": "movie",
+      "name": "Undine",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt11617052.webp",
+      "releaseInfo": "2021",
+      "description": "Undine works as a historian lecturing on Berlin's urban development. But when the man she loves leaves her, the ancient myth catches up with her. Undine has to kill the man who betrays her and return to the water.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "imdbRating": "6.6",
+      "director": [
+        "Christian Petzold"
+      ]
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt31450459.webp",
+      "releaseInfo": "2026",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "genres": [
+        "Comedy",
         "Drama"
       ],
       "imdbRating": "7.4",
       "director": [
-        "Pedro Almod\u00f3var"
+        "Alejandro G. I\u00f1\u00e1rritu"
       ]
     },
     {
-      "id": "tt0115964",
+      "id": "tt38134777",
       "type": "movie",
-      "name": "Crash",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0115964.webp",
-      "releaseInfo": "1997",
-      "description": "A car crash victim suddenly finds himself turned on by car accidents and becomes involved with an underground sub-culture of like-minded souls.",
+      "name": "Saturn Return",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt38134777.webp",
+      "releaseInfo": "2027",
+      "description": "A Chicago love story follows two college sweethearts over a decade as they navigate the complexities of adulthood and fate tests their youthful dreams.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": [
+        "Greg Kwedar"
+      ]
+    },
+    {
+      "id": "tt0114427",
+      "type": "movie",
+      "name": "Shinjuku Boys",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0114427.webp",
+      "releaseInfo": "1995",
+      "description": "This documentary is set in the New Marilyn night club in Tokyo, Japan - where the hosts are transgender men. They can only make their living as hosts in a nightclub with other wannabes like them. The young women who come there often have relationships with them but the underlying fear is whether suc",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "7.2",
+      "director": [
+        "Kim Longinotto",
+        "Jano Williams"
+      ]
+    },
+    {
+      "id": "tt3993894",
+      "type": "movie",
+      "name": "Queen of Earth",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt3993894.webp",
+      "releaseInfo": "2015",
+      "description": "Two women who grew up together discover they have drifted apart when they retreat to a lake house together.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "director": [
+        "Alex Ross Perry"
+      ]
+    },
+    {
+      "id": "tt28366692",
+      "type": "movie",
+      "name": "Janet Planet",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt28366692.webp",
+      "releaseInfo": "2024",
+      "description": "In rural Western Massachusetts, 11-year-old Lacy spends the summer of 1991 at home, enthralled by her own imagination and the attention of her mother, Janet. As the months pass, three visitors enter their orbit, all captivated by ...",
       "genres": [
         "Drama"
       ],
+      "imdbRating": "6.1",
+      "director": [
+        "Annie Baker"
+      ]
+    },
+    {
+      "id": "tt30144839",
+      "type": "movie",
+      "name": "One Battle After Another",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt30144839.webp",
+      "releaseInfo": "2025",
+      "description": "When their enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own.",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.6",
+      "director": [
+        "Paul Thomas Anderson"
+      ]
+    },
+    {
+      "id": "tt0209933",
+      "type": "movie",
+      "name": "Beau Travail",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0209933.webp",
+      "releaseInfo": "2000",
+      "description": "An ex-Foreign Legion officer recalls his once-glorious life of leading troops in Djibouti.",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.3",
+      "director": [
+        "Claire Denis"
+      ]
+    },
+    {
+      "id": "tt7557108",
+      "type": "movie",
+      "name": "Saint Maud",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt7557108.webp",
+      "releaseInfo": "2021",
+      "description": "A pious nurse becomes dangerously obsessed with saving the soul of her dying patient.",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.6",
+      "director": [
+        "Rose Glass"
+      ]
+    },
+    {
+      "id": "tt10944760",
+      "type": "movie",
+      "name": "Titane",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt10944760.webp",
+      "releaseInfo": "2021",
+      "description": "Following a series of unexplained crimes, a father is reunited with the son who has been missing for ten years.",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
       "imdbRating": "6.4",
+      "director": [
+        "Julia Ducournau"
+      ]
+    },
+    {
+      "id": "tt8359848",
+      "type": "movie",
+      "name": "Climax",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt8359848.webp",
+      "releaseInfo": "2019",
+      "description": "French dancers gather in a remote, empty school building to rehearse on a wintry night. The all-night celebration morphs into a hallucinatory nightmare when they learn their sangria is laced with LSD.",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Music"
+      ],
+      "imdbRating": "6.9",
+      "director": [
+        "Gaspar No\u00e9"
+      ]
+    },
+    {
+      "id": "tt0460829",
+      "type": "movie",
+      "name": "Inland Empire",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0460829.webp",
+      "releaseInfo": "2007",
+      "description": "As an actress begins to adopt the persona of her character in a film, her world becomes nightmarish and surreal.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "imdbRating": "6.8",
+      "director": [
+        "David Lynch"
+      ]
+    },
+    {
+      "id": "tt1974419",
+      "type": "movie",
+      "name": "The Neon Demon",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt1974419.webp",
+      "releaseInfo": "2016",
+      "description": "An aspiring model, Jesse, is new to Los Angeles. However, her beauty and youth, which generate intense fascination and jealousy within the fashion industry, may prove themselves sinister.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.1",
+      "director": [
+        "Nicolas Winding Refn"
+      ]
+    },
+    {
+      "id": "tt4714782",
+      "type": "movie",
+      "name": "Personal Shopper",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4714782.webp",
+      "releaseInfo": "2017",
+      "description": "A personal shopper in Paris refuses to leave the city until she makes contact with her twin brother who previously died there. Her life becomes more complicated when a mysterious person contacts her via text message.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.1",
+      "director": [
+        "Olivier Assayas"
+      ]
+    },
+    {
+      "id": "tt0094964",
+      "type": "movie",
+      "name": "Dead Ringers",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0094964.webp",
+      "releaseInfo": "1988",
+      "description": "Twin gynecologists take full advantage of the fact that nobody can tell them apart, until their relationship begins to deteriorate over a woman.",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "7.2",
       "director": [
         "David Cronenberg"
       ]
     },
     {
-      "id": "tt0114323",
+      "id": "tt0100234",
       "type": "movie",
-      "name": "Safe",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0114323.webp",
-      "releaseInfo": "1995",
-      "description": "An affluent and unexceptional homemaker in the suburbs develops multiple chemical sensitivity.",
+      "name": "Close-Up",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0100234.webp",
+      "releaseInfo": "1991",
+      "description": "The true story of Hossain Sabzian, a cinephile who impersonated the director Mohsen Makhmalbaf to convince a family they would star in his so-called new film.",
       "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.1",
-      "director": [
-        "Todd Haynes"
-      ]
-    },
-    {
-      "id": "tt0168629",
-      "type": "movie",
-      "name": "Dancer in the Dark",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0168629.webp",
-      "releaseInfo": "2000",
-      "description": "An Eastern European US immigrant with a love for musicals has to cope with the gradual loss of her vision.",
-      "genres": [
+        "Biography",
         "Crime",
-        "Drama",
-        "Musical"
+        "Drama"
       ],
-      "imdbRating": "7.9",
+      "imdbRating": "8.2",
       "director": [
-        "Lars von Trier"
-      ]
-    },
-    {
-      "id": "tt7282468",
-      "type": "movie",
-      "name": "Burning",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt7282468.webp",
-      "releaseInfo": "2018",
-      "description": "Jong-su bumps into a girl who used to live in the same neighborhood, who asks him to look after her cat while she's on a trip to Africa. When back, she introduces Ben, a mysterious guy she met there, who confesses his secret hobby.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.4",
-      "director": [
-        "Lee Chang-dong"
-      ]
-    },
-    {
-      "id": "tt8613070",
-      "type": "movie",
-      "name": "Portrait of a Lady on Fire",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt8613070.webp",
-      "releaseInfo": "2020",
-      "description": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "8.0",
-      "director": [
-        "C\u00e9line Sciamma"
-      ]
-    },
-    {
-      "id": "tt5715874",
-      "type": "movie",
-      "name": "The Killing of a Sacred Deer",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt5715874.webp",
-      "releaseInfo": "2017",
-      "description": "A devious teen starts to insinuate himself into the life of a renowned surgeon and his family.",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "7.0",
-      "director": [
-        "Yorgos Lanthimos"
-      ]
-    },
-    {
-      "id": "tt6998518",
-      "type": "movie",
-      "name": "Mandy",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt6998518.webp",
-      "releaseInfo": "2018",
-      "description": "The enchanted lives of a couple in a secluded forest are brutally shattered by a nightmarish hippie cult and their demon-biker henchmen, propelling a man into a spiraling, surreal rampage of vengeance.",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "6.5",
-      "director": [
-        "Panos Cosmatos"
-      ]
-    },
-    {
-      "id": "tt2798920",
-      "type": "movie",
-      "name": "Annihilation",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2798920.webp",
-      "releaseInfo": "2018",
-      "description": "A biologist signs up for a dangerous, secret expedition in which the laws of nature don't apply.",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Horror"
-      ],
-      "imdbRating": "6.8",
-      "director": [
-        "Alex Garland"
-      ]
-    },
-    {
-      "id": "tt13521006",
-      "type": "movie",
-      "name": "Beau Is Afraid",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt13521006.webp",
-      "releaseInfo": "2023",
-      "description": "Following the sudden death of his mother, a mild-mannered but anxiety-ridden man confronts his darkest fears as he embarks on an epic odyssey back home.",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Horror"
-      ],
-      "imdbRating": "6.6",
-      "director": [
-        "Ari Aster"
-      ]
-    },
-    {
-      "id": "tt4263482",
-      "type": "movie",
-      "name": "The Witch",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4263482.webp",
-      "releaseInfo": "2016",
-      "description": "An isolated Puritan family in 1630s New England comes unraveled by the forces of witchcraft and possession.",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "7.0",
-      "director": [
-        "Robert Eggers"
-      ]
-    },
-    {
-      "id": "tt4846232",
-      "type": "movie",
-      "name": "Good Time",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4846232.webp",
-      "releaseInfo": "2017",
-      "description": "After a botched robbery lands his brother in jail, a small-time criminal traverses the depraved underbelly of New York City in search of bail money.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.3",
-      "director": [
-        "Benny Safdie",
-        "Josh Safdie"
+        "Abbas Kiarostami"
       ]
     },
     {
@@ -418,10 +433,11 @@
       "name": "Werwulf",
       "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt35514120.webp",
       "releaseInfo": "2026",
-      "description": "A harrowing tale of devotion, damnation and the devil within.",
+      "description": "In medieval Britain, a mysterious creature stalks the foggy countryside, transforming local folklore into terrifying reality as villagers face an ancient supernatural threat.",
       "genres": [
         "Horror"
       ],
+      "imdbRating": "",
       "director": [
         "Robert Eggers"
       ]
@@ -591,20 +607,53 @@
       ]
     },
     {
-      "id": "tt33764258",
+      "id": "tt39328391",
       "type": "movie",
-      "name": "The Odyssey",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt33764258.webp",
+      "name": "Coward",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt39328391.webp",
       "releaseInfo": "2026",
-      "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
+      "description": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
+        "Drama",
+        "Romance",
+        "War"
       ],
-      "imdbRating": "8.4",
+      "imdbRating": "7.3",
       "director": [
-        "Christopher Nolan"
+        "Lukas Dhont"
+      ]
+    },
+    {
+      "id": "tt35939341",
+      "type": "movie",
+      "name": "Split Rock",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt35939341.webp",
+      "releaseInfo": "2026",
+      "description": "Geologists Lauren and Ben investigate a strange anomaly discovered deep within the rocky depths of the Canadian Badlands. After unearthing an ancient force hidden in the hills, the couple must face a series of ever-intensifying horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "imdbRating": "6.1",
+      "director": [
+        "Ryan Glover"
+      ]
+    },
+    {
+      "id": "tt34378250",
+      "type": "movie",
+      "name": "Pendulum",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt34378250.webp",
+      "releaseInfo": "2026",
+      "description": "After a shared tragedy, married couple Patrick and Abigail travel to a secluded new-age retreat in New Mexico for healing. As Abigail leans deeper into the teachings of enigmatic group leader Ella-Rose, Patrick's paranoia mounts over whether they're dealing with a cult\u2014or his own unraveling grip on ",
+      "genres": [
+        "Mystery",
+        "Horror",
+        "Thriller"
+      ],
+      "director": [
+        "Mark Heyman"
       ]
     },
     {
@@ -638,23 +687,6 @@
       "imdbRating": "7.2",
       "director": [
         "Nobuhiko Obayashi"
-      ]
-    },
-    {
-      "id": "tt0254686",
-      "type": "movie",
-      "name": "The Piano Teacher",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt0254686.webp",
-      "releaseInfo": "2001",
-      "description": "A young man romantically pursues his masochistic piano teacher.",
-      "genres": [
-        "Drama",
-        "Music",
-        "Romance"
-      ],
-      "imdbRating": "7.5",
-      "director": [
-        "Michael Haneke"
       ]
     },
     {
@@ -757,37 +789,6 @@
       "imdbRating": "5.8",
       "director": [
         "Jane Schoenbrun"
-      ]
-    },
-    {
-      "id": "tt4954522",
-      "type": "movie",
-      "name": "Raw",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4954522.webp",
-      "releaseInfo": "2017",
-      "description": "A young woman, studying to be a vet, develops a craving for human flesh.",
-      "genres": [
-        "Drama",
-        "Horror"
-      ],
-      "imdbRating": "6.9",
-      "director": [
-        "Julia Ducournau"
-      ]
-    },
-    {
-      "id": "tt19770238",
-      "type": "movie",
-      "name": "Aftersun",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt19770238.webp",
-      "releaseInfo": "2022",
-      "description": "Sophie reflects on the shared joy and private melancholy of a holiday she took with her father twenty years earlier. Memories real and imagined fill the gaps between as she tries to reconcile the father she knew with the man she d...",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "7.6",
-      "director": [
-        "Charlotte Wells"
       ]
     },
     {
