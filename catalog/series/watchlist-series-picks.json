@@ -1,181 +1,176 @@
 {
   "metas": [
     {
-      "id": "tt37433759",
+      "id": "tt30495117",
       "type": "series",
-      "name": "Trinity",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt37433759.webp",
-      "releaseInfo": "2026\u2013",
-      "description": "A dedicated Naval Officer's life takes an unexpected turn when her connection to the Secretary of Defense leads her into a web of political intrigue and potential conspiracy.",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": ""
-    },
-    {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt26598805.webp",
-      "releaseInfo": "2026\u2013",
-      "description": "Ex-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim.",
+      "name": "The Twin",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt30495117.webp",
+      "releaseInfo": "2027\u2013",
+      "description": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events.",
       "genres": [
         "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": ""
+        "Drama"
+      ]
     },
     {
-      "id": "tt15428778",
+      "id": "tt38625419",
       "type": "series",
-      "name": "Mayfair Witches",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt15428778.webp",
-      "releaseInfo": "2023\u2013",
-      "description": "A neurosurgeon discovers she is the unlikely heir to a family of witches and must contend with a sinister presence that has haunted her family for generations.",
+      "name": "Tainted",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt38625419.webp",
+      "releaseInfo": "2027\u2013",
+      "description": "A gruesome murder during a cold winter in eastern France forces Detective Malin Fors to confront both a ruthless killer and her own repressed past.",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt33270279",
+      "type": "series",
+      "name": "The Spot",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt33270279.webp",
+      "releaseInfo": "2027\u2013",
+      "description": "A successful surgeon and her school teacher husband suspect she might be responsible for a child's hit-and-run death. While looking into the matter, dark secrets are revealed that will test their relationship as they confront the possibility of hidden guilt and betrayal.",
       "genres": [
         "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "6.2"
+        "Mystery",
+        "Crime"
+      ]
     },
     {
-      "id": "tt4276618",
+      "id": "tt36770974",
       "type": "series",
-      "name": "C.B. Strike",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4276618.webp",
-      "releaseInfo": "2017\u2013",
-      "description": "Private investigator and war veteran Cormoran Strike and his assistant Robin Ellacott use their unique skills to investigate complex cases that the London police are unable to solve.",
+      "name": "Hell Motel",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt36770974.webp",
+      "releaseInfo": "2025",
+      "description": "10 true crime obsessives invited to the opening weekend of the newly renovated Cold River Motel, the site of a 30-year-old unsolved Satanic Mass Murder. History repeats itself when the guests start getting knocked off one by one.",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.5"
+    },
+    {
+      "id": "tt38556610",
+      "type": "series",
+      "name": "Poser",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt38556610.webp",
+      "releaseInfo": "2027\u2013",
+      "description": "Ex-best friends reunite during their senior year of high school. But their unresolved past sparks a psychological game of betrayal and heartbreak.",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt5753856.webp",
+      "releaseInfo": "2017\u20132020",
+      "description": "A family saga with a supernatural twist, set in a German town where the disappearance of two young children exposes the relationships among four families.",
       "genres": [
         "Crime",
         "Drama",
         "Mystery"
       ],
-      "imdbRating": "7.9"
+      "imdbRating": "8.7"
     },
     {
-      "id": "tt33043892",
+      "id": "tt2103085",
       "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt33043892.webp",
-      "releaseInfo": "2025\u2013",
-      "description": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.",
+      "name": "Top of the Lake",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2103085.webp",
+      "releaseInfo": "2013\u20132017",
+      "description": "A detective battles the local populace and her own dark past while investigating the disappearance of a pregnant twelve-year-old girl.",
       "genres": [
         "Crime",
         "Drama",
         "Mystery"
       ],
-      "imdbRating": "9.0"
+      "imdbRating": "7.4"
     },
     {
-      "id": "tt12759100",
+      "id": "tt3428912",
       "type": "series",
-      "name": "Somebody Somewhere",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt12759100.webp",
-      "releaseInfo": "2022\u20132024",
-      "description": "Sam is a true Kansan on the surface, but beneath it all she struggles to fit the hometown mold. Grappling with loss and acceptance, she discovers herself and a community of outsiders who don't fit in but don't give up.",
+      "name": "Happy Valley",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt3428912.webp",
+      "releaseInfo": "2014\u20132023",
+      "description": "Yorkshire-based crime drama centering on the personal and professional life of Police Sergeant Catherine Cawood.",
       "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt5460226",
-      "type": "series",
-      "name": "Search Party",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt5460226.webp",
-      "releaseInfo": "2016\u20132022",
-      "description": "Search Party is a dark comedy about four self-absorbed twenty-somethings who become entangled in an ominous mystery when a former college acquaintance suddenly disappears.",
-      "genres": [
-        "Comedy",
         "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt8101850",
-      "type": "series",
-      "name": "Undone",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt8101850.webp",
-      "releaseInfo": "2019\u20132022",
-      "description": "After she very narrowly survives a serious car accident, a woman discovers that she has a new relationship with time.",
-      "genres": [
-        "Animation",
         "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt10802170",
-      "type": "series",
-      "name": "The Rehearsal",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt10802170.webp",
-      "releaseInfo": "2022\u2013",
-      "description": "Nathan Fielder gives people a chance to rehearse for their own lives in a world where nothing ever works out as expected.",
-      "genres": [
-        "Documentary",
-        "Comedy"
+        "Thriller"
       ],
       "imdbRating": "8.5"
     },
     {
-      "id": "tt2699128",
+      "id": "tt4288182",
       "type": "series",
-      "name": "The Leftovers",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2699128.webp",
-      "releaseInfo": "2014\u20132017",
-      "description": "Three years after the disappearance of 2% of the global human population, a group of people in a small New York community try to continue their lives while coping with the tragedy of the unexplained nature of the event.",
+      "name": "Atlanta",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt4288182.webp",
+      "releaseInfo": "2016\u20132022",
+      "description": "Earn and his cousin Alfred try to make their way in the world through Atlanta's rap scene. Along the way they come face-to-face with social and economic issues touching on race, relationships, poverty, status, and parenthood.",
       "genres": [
+        "Comedy",
         "Drama",
-        "Fantasy",
-        "Mystery"
+        "Music"
       ],
-      "imdbRating": "8.3"
+      "imdbRating": "8.6"
     },
     {
-      "id": "tt13623580",
+      "id": "tt5348176",
       "type": "series",
-      "name": "Reservation Dogs",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt13623580.webp",
-      "releaseInfo": "2021\u20132023",
-      "description": "Comedy series about four Native American teenagers growing up on a reservation in eastern Oklahoma.",
+      "name": "Barry",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt5348176.webp",
+      "releaseInfo": "2018\u20132023",
+      "description": "A hitman from the Midwest moves to Los Angeles and gets caught up in the city's theatre arts scene.",
       "genres": [
+        "Action",
         "Comedy",
         "Crime"
       ],
       "imdbRating": "8.3"
     },
     {
-      "id": "tt7520794",
+      "id": "tt21056886",
       "type": "series",
-      "name": "Russian Doll",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt7520794.webp",
-      "releaseInfo": "2019\u20132022",
-      "description": "A cynical young woman in New York City keeps dying and returning to the party that's being thrown in her honor on that same evening. She tries to find a way out of this strange time loop.",
+      "name": "Scavengers Reign",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt21056886.webp",
+      "releaseInfo": "2023",
+      "description": "The crew of a damaged deep space freighter are stranded on a beautiful but dangerous planet.",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Mystery"
+        "Animation",
+        "Adventure",
+        "Drama"
       ],
-      "imdbRating": "7.7"
+      "imdbRating": "8.6"
     },
     {
-      "id": "tt5580146",
+      "id": "tt28093628",
       "type": "series",
-      "name": "Maniac",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt5580146.webp",
-      "releaseInfo": "2018",
-      "description": "Two strangers are drawn to a mysterious pharmaceutical trial for a drug that they're assured will, with no complications or side-effects whatsoever, permanently solve all of their problems. Things do not go as planned.",
+      "name": "Common Side Effects",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt28093628.webp",
+      "releaseInfo": "2024\u2013",
+      "description": "Two former classmates uncover a sinister conspiracy to destroy a mushroom that can cure all the world's diseases.",
       "genres": [
+        "Animation",
         "Comedy",
-        "Drama",
-        "Sci-Fi"
+        "Drama"
       ],
-      "imdbRating": "7.6"
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt10383046",
+      "type": "series",
+      "name": "Veneno",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt10383046.webp",
+      "releaseInfo": "2020",
+      "description": "A biographical story of TV personality and transgender icon La Veneno and those who surrounded her.",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "8.6"
     },
     {
       "id": "tt22202452",
@@ -327,30 +322,31 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt11204260",
+      "id": "tt37433759",
       "type": "series",
-      "name": "I May Destroy You",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt11204260.webp",
-      "releaseInfo": "2020",
-      "description": "The question of sexual consent in contemporary life and how, in the new landscape of dating and relationships, we make the distinction between liberation and exploitation.",
+      "name": "Trinity",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt37433759.webp",
+      "releaseInfo": "2026\u2013",
+      "description": "A dedicated Naval Officer's life takes an unexpected turn when her connection to the Secretary of Defense leads her into a web of political intrigue and potential conspiracy.",
       "genres": [
-        "Drama"
+        "Drama",
+        "Thriller"
       ],
-      "imdbRating": "8.0"
+      "imdbRating": ""
     },
     {
-      "id": "tt2649356",
+      "id": "tt26598805",
       "type": "series",
-      "name": "Sharp Objects",
-      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt2649356.webp",
-      "releaseInfo": "2018",
-      "description": "After treating her mental illness, crime reporter Camille Preaker returns to her hometown to solve the murder of two young girls. However, she is forced to face and deal with her own demons too.",
+      "name": "Nocturne",
+      "poster": "https://mattloud.github.io/stremio-watchlist/posters/tt26598805.webp",
+      "releaseInfo": "2026\u2013",
+      "description": "Ex-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim.",
       "genres": [
         "Crime",
         "Drama",
-        "Mystery"
+        "Thriller"
       ],
-      "imdbRating": "8.0"
+      "imdbRating": ""
     }
   ]
 }
